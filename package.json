@@ -7,12 +7,11 @@
     "client"
   ],
   "scripts": {
-    "dev": "cd client && npm run dev",
-    "build": "cd client && npm run build",
+    "dev": "node init && cd client && npm run dev",
+    "build": "node init && cd client && npm run build",
     "preview": "cd client && npm run preview"
   },
   "dependencies": {
     "react-toastify": "^11.0.5"
   }
 }
-
