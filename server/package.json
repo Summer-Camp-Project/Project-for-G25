@@ -4,8 +4,8 @@
   "description": "Backend server for EthioHeritage360",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "seed": "node scripts/seed.js",
     "setup-super-admin": "node scripts/seedSystemSettings.js",
     "setup-production": "node scripts/setupProduction.js",
