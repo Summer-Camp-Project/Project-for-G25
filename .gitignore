@@ -10,8 +10,6 @@ client/build/
 server/dist/
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -36,7 +34,6 @@ coverage/
 .eslintcache
 
 # Editor directories and files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -83,7 +80,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -92,3 +88,4 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+config.bat
